@@ -1,2 +1,2 @@
-// Indirizzo e chiave PUBBLICA (anon / publishable) del progetto Supabase. Mai la chiave "secret" o "service_role".
-const ARCHIVIO={url:'',chiave:''};
+// Indirizzo e chiave PUBBLICA (publishable) dell'archivio.
+const ARCHIVIO={url:'https://babvjedcghnflntemzoh.supabase.co',chiave:'sb_publishable_nnAjYi-Trv6FhkjaXgOt3w_qGPjTqdy'};
